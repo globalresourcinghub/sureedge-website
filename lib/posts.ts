@@ -9,6 +9,44 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: "year-end-tax-moves-2026",
+    title: "Year-End Tax Moves to Make Before December 31, 2026",
+    date: "November 1, 2026",
+    category: "Tax Tips",
+    excerpt: "The window to lower your 2026 tax bill closes on December 31. Here are the moves worth making before the year ends.",
+    content: `Once January arrives, most of your options for the prior tax year are gone. The weeks between now and December 31 are when real tax savings actually happen. Here is what I walk clients through every fall.
+
+**Max out your retirement contributions**
+
+This is the single biggest lever most people have. For 2026, you can defer up to $24,500 into a 401(k). If you are 50 or older, the catch-up brings that to $32,500, and if you are between 60 and 63, a higher catch-up allows up to $35,750 total. Employee deferrals generally have to be made through payroll by December 31, so if you want to add more, talk to your employer now rather than in late December.
+
+Traditional and Roth IRA contributions are capped at $7,500 for 2026, or $8,600 if you are 50 or older. You technically have until the April filing deadline to fund an IRA for 2026, but deciding the amount now keeps it from slipping through the cracks.
+
+If you are on a high-deductible health plan, a Health Savings Account is one of the few accounts that is deductible going in and tax-free coming out for medical costs. The 2026 limits are $4,400 for self-only coverage and $8,750 for family coverage, plus an extra $1,000 if you are 55 or older.
+
+**Harvest your investment losses**
+
+If you hold taxable investments that are down for the year, selling them locks in a loss you can use to offset realized gains. If your losses exceed your gains, you can deduct up to $3,000 against ordinary income and carry the rest forward to future years. Just watch the wash-sale rule: if you buy the same or a substantially identical security within 30 days before or after the sale, the loss is disallowed.
+
+**Bunch your deductions and charitable giving**
+
+For 2026, the standard deduction is $16,100 for single filers and $32,200 for married couples filing jointly. If your itemized deductions land just under that line, bunching two years of charitable giving into a single year can push you over the threshold so you get the benefit. Donating appreciated stock you have held more than a year is especially efficient, because you deduct the full market value and avoid the capital gains tax you would owe if you sold it.
+
+**If you own a business, act before the books close**
+
+Business owners have the most to gain from year-end planning, and the most to lose by waiting. A few moves worth reviewing before December 31: purchasing equipment you genuinely need so you can expense it this year, funding a Solo 401(k) or SEP-IRA, confirming your fourth-quarter estimated payment is ready for its January 15, 2027 due date, and checking that your S-Corp salary is reasonable and properly documented for the year.
+
+**Check your withholding before the surprise arrives**
+
+If you have had a side income, sold an asset, or changed jobs this year, your withholding may not match what you actually owe. A quick projection now gives you time to adjust a final paycheck or make an estimated payment, which is far better than discovering an underpayment penalty when you file.
+
+**Revisit anything that changed this year**
+
+Marriage, a new child, a home purchase, a move to a new state, or a change in income can all shift your filing status, your bracket, and the credits you qualify for. These are easy to overlook until filing season, when it is too late to plan around them.
+
+The common thread is simple: the decisions that reduce your taxes have to be made before the year ends, not when you file. At SureEdge Tax & Advisory, we review your full picture and build a year-end plan that fits your situation. If you want to know which of these moves apply to you, reach out before December 31 and we will take a look.`
+  },
+  {
     slug: "stress-free-tax-filing",
     title: "Stress-Free Tax Filing: What You Need to Know",
     date: "March 28, 2026",

@@ -155,6 +155,7 @@ export default function BusinessTaxIntakePage() {
 
             <select name="taxYear" required style={selectStyle} defaultValue="">
               <option value="">Tax Year - Select</option>
+              <option>2025</option>
               <option>2024</option>
               <option>2023</option>
               <option>2022 or earlier</option>
