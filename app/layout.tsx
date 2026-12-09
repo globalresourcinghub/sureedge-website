@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
@@ -12,6 +13,7 @@ const SITE_URL = "https://www.sureedgetax.com";
 const DEFAULT_TITLE = "SureEdge Tax & Advisory | Tax Services by a Licensed Enrolled Agent";
 const DEFAULT_DESCRIPTION =
   "Virtual tax preparation, bookkeeping, payroll, and IRS representation by a licensed Enrolled Agent on our team. Based in Texas, serving individuals and small businesses nationwide.";
+const GA_MEASUREMENT_ID = "G-YBD5VMDTRG";
 const DEFAULT_OG_IMAGE = "/sureedge-logo-whatsapp.png"; // 1200x630 preferred
 
 export const metadata: Metadata = {
@@ -125,6 +127,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <ChatWidget />
         <VisitTracker />
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
+          strategy="afterInteractive"
+        />
+        <Script id="ga-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GA_MEASUREMENT_ID}');`}
+        </Script>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationLd) }}
