@@ -15,7 +15,7 @@ export default function Privacy() {
   return (
     <div style={{maxWidth:"780px",margin:"0 auto",padding:"64px 24px"}}>
       <h1 style={{fontSize:"28px",fontWeight:700,color:"#1a2e4a",marginBottom:"6px"}}>Privacy Policy</h1>
-      <p style={{fontSize:"12px",color:"#555",marginBottom:"40px"}}>Last updated: April 4, 2026</p>
+      <p style={{fontSize:"12px",color:"#555",marginBottom:"40px"}}>Last updated: December 18, 2026</p>
 
       <div style={{display:"flex",flexDirection:"column",gap:"32px",fontSize:"13px",color:"#444",lineHeight:1.8}}>
 
@@ -58,7 +58,7 @@ export default function Privacy() {
           <ul style={{paddingLeft:"20px",marginBottom:"10px"}}>
             <li>Your questions and the AI responses are logged to a secure database</li>
             <li>Your IP address is recorded and used to enforce usage limits (30 questions per day per IP address)</li>
-            <li>Your approximate city, region, and country are derived from your IP address using a third-party geolocation service (ip-api.com)</li>
+            <li>Your approximate city, region, and country are determined from your IP address by our hosting provider, Vercel. We do not send your IP address to a separate geolocation service.</li>
             <li>A Google Analytics event is recorded when you send a message</li>
           </ul>
           <p>The chatbot is powered by Anthropic Claude AI. Questions you submit may be processed by Anthropic in accordance with their privacy policy. The chatbot provides general information only and does not constitute personalized tax advice.</p>
@@ -75,10 +75,9 @@ export default function Privacy() {
           <ul style={{paddingLeft:"20px"}}>
             <li><strong>Google Analytics</strong> — aggregated website usage statistics. Data is anonymized and subject to Google&apos;s Privacy Policy.</li>
             <li><strong>Anthropic</strong> — powers our AI tax assistant chatbot. Questions submitted are processed by Anthropic subject to their Privacy Policy.</li>
-            <li><strong>ip-api.com</strong> — converts IP addresses to approximate geographic locations (city, region, country). No personal data beyond the IP is shared.</li>
             <li><strong>Supabase</strong> — secure database used to store website analytics and chatbot interaction logs. Data is stored in the United States.</li>
             <li><strong>Web3Forms</strong> — processes contact and quote form submissions and delivers them to our email.</li>
-            <li><strong>Vercel</strong> — hosts our website and may log standard web server information including IP addresses.</li>
+            <li><strong>Vercel</strong> — hosts our website, may log standard web server information including IP addresses, and provides the approximate location (city, region, country) we record for site visits and chatbot use.</li>
           </ul>
         </section>
 
