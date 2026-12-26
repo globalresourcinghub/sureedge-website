@@ -34,7 +34,7 @@
     width:900px; height:920px;
     position:relative; overflow:hidden;
     background:#0b1a2e;
-    transform-origin:top left;
+    transform-origin:top center;
   }
   .bg-base {
     position:absolute; inset:0;
@@ -116,6 +116,32 @@
   .cta-btn { background:linear-gradient(135deg,#c9a227 0%,#e8c84a 50%,#a8852a 100%); border-radius:60px; padding:20px 44px; display:flex; flex-direction:column; align-items:center; gap:2px; box-shadow:0 8px 36px rgba(201,162,39,0.42); text-decoration:none; }
   .cta-top { font-size:10px; font-weight:500; letter-spacing:0.22em; text-transform:uppercase; color:#4a2e00; }
   .cta-main { font-family:'Playfair Display', serif; font-size:19px; font-weight:700; color:#1a0e00; }
+
+  /* PHONES & TABLETS: full-width layout instead of a scaled-down banner */
+  @media (max-width:939px) {
+    body { display:block; padding:0; background:#0b1a2e; }
+    .banner { width:100%; height:auto; min-height:100vh; min-height:100svh; display:flex; }
+    .content { position:relative; inset:auto; flex:1; min-width:0; max-width:640px; margin:0 auto; padding:32px 24px 32px 31px; }
+    .header svg { width:56px; height:56px; flex-shrink:0; }
+    .brand-block { margin-left:14px; }
+    .brand-name { font-size:26px; }
+    .headline { font-size:clamp(40px, 14vw, 88px); margin-bottom:32px; }
+    .trust-row { margin-bottom:28px; }
+    .trust-item { flex:1; padding:0 12px; }
+    .trust-item:last-child { padding-right:0; }
+    .trust-val { font-size:clamp(16px, 4.8vw, 26px); }
+    .trust-lbl { font-size:10px; letter-spacing:0.06em; color:rgba(255,255,255,0.6); }
+    .pill-row { display:contents; }
+    .pills { display:grid; grid-template-columns:repeat(2, 1fr); }
+    .pill { padding:11px 6px; font-size:13px; letter-spacing:0.02em; }
+    .footer { flex-direction:column-reverse; align-items:stretch; gap:24px; }
+    .footer-left { align-items:center; text-align:center; }
+    .meta-line { flex-wrap:wrap; justify-content:center; font-size:13px; color:rgba(255,255,255,0.6); }
+  }
+  @media (max-width:480px) {
+    .meta-line { flex-direction:column; gap:6px; }
+    .meta-line .dot, .meta-line .sep { display:none; }
+  }
 </style>
 </head>
 <body>
@@ -188,7 +214,7 @@
         <div class="meta-line">
           <span class="dot"></span>
           <span>contact@sureedgetax.com</span>
-          <span style="opacity:0.3">·</span>
+          <span class="sep" style="opacity:0.3">·</span>
           <span>Texas-Based · All 50 States</span>
         </div>
       </div>
@@ -204,6 +230,7 @@
 <script>
   function scale() {
     const b = document.getElementById('banner');
+    if (window.innerWidth < 940) { b.style.transform = ''; document.body.style.height = ''; return; }
     const s = Math.min((window.innerWidth-40)/900, (window.innerHeight-40)/920, 1);
     b.style.transform = `scale(${s})`;
     document.body.style.height = (920*s+40)+'px';
