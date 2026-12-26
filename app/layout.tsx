@@ -14,7 +14,8 @@ const DEFAULT_TITLE = "SureEdge Tax & Advisory | Tax Services by a Licensed Enro
 const DEFAULT_DESCRIPTION =
   "Virtual tax preparation, bookkeeping, payroll, and IRS representation by a licensed Enrolled Agent on our team. Based in Texas, serving individuals and small businesses nationwide.";
 const GA_MEASUREMENT_ID = "G-YBD5VMDTRG";
-const DEFAULT_OG_IMAGE = "/sureedge-logo-whatsapp.png"; // 1200x630 preferred
+const DEFAULT_OG_IMAGE = "/sureedge-banner-preview.jpg"; // 1200x630
+const LOGO_IMAGE = "/sureedge-logo-whatsapp.png";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -69,7 +70,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@type": "Organization",
     name: "SureEdge Tax & Advisory",
     url: SITE_URL,
-    logo: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
+    logo: `${SITE_URL}${LOGO_IMAGE}`,
     description: DEFAULT_DESCRIPTION,
     email: "contact@sureedgetax.com",
     address: {

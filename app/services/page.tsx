@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: "Our Services | SureEdge Tax & Advisory",
     description: "Full-service tax and advisory for individuals and small businesses. Prepared by a licensed Enrolled Agent, serving clients nationwide.",
     url: "/services",
+    images: ["/sureedge-banner-preview.jpg"],
   },
 };
 

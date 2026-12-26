@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: "Tax Tips & Advisory Insights | SureEdge",
     description: "Practical tax tips, small-business bookkeeping advice, and IRS compliance guidance.",
     url: "/blog",
+    images: ["/sureedge-banner-preview.jpg"],
   },
 };
 

@@ -19,6 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: post.title,
       description: post.excerpt,
       url: `/blog/${slug}`,
+      images: ["/sureedge-banner-preview.jpg"],
       publishedTime: post.date,
       authors: ["SureEdge Tax & Advisory"],
     },
