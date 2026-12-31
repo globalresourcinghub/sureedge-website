@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'; // v2
+import { locationFromHeaders } from '@/lib/geo';
 
 const SYSTEM_PROMPT = `You are a friendly and knowledgeable tax assistant for SureEdge Tax & Advisory, a Texas-based tax services business with a licensed Enrolled Agent on its team, serving clients nationwide.
 
@@ -19,22 +20,6 @@ You represent a professional tax services business. Maintain accuracy and profes
 const ipRequestCounts = new Map<string, { count: number; resetTime: number }>();
 const SESSION_LIMIT = 10;
 const IP_DAILY_LIMIT = 30;
-
-async function getLocationFromIP(ip: string) {
-  try {
-    if (!ip || ip === 'unknown' || ip === '127.0.0.1' || ip.startsWith('192.168') || ip.startsWith('10.') || ip.startsWith('::1')) {
-      return { city: 'Local', country: 'Local', region: 'Local' };
-    }
-    const r = await fetch(`http://ip-api.com/json/${ip}?fields=status,city,regionName,country`, { signal: AbortSignal.timeout(3000) });
-    const d = await r.json();
-    if (d.status === 'success') {
-      return { city: d.city || 'Unknown', country: d.country || 'Unknown', region: d.regionName || 'Unknown' };
-    }
-    return { city: 'Unknown', country: 'Unknown', region: 'Unknown' };
-  } catch {
-    return { city: 'Unknown', country: 'Unknown', region: 'Unknown' };
-  }
-}
 
 async function logToSupabase(data: {
   ip: string; city: string; country: string; region: string;
@@ -100,7 +85,7 @@ export async function POST(req: NextRequest) {
 
     // Get location and call Claude in parallel
     const [location, claudeResponse] = await Promise.all([
-      getLocationFromIP(ip),
+      Promise.resolve(locationFromHeaders(req.headers)),
       fetch('https://api.anthropic.com/v1/messages', {
         method: 'POST',
         headers: {

@@ -299,7 +299,7 @@ export default function About() {
                   borderRadius: "0 12px 12px 0",
                 }}>
                   <p style={{ fontSize: "14px", fontStyle: "italic", color: C.textDark, lineHeight: 1.6, margin: 0 }}>
-                    "Delivered personally, accessibly, and affordably. Every client, every time."
+                    "Delivered personally, accessibly, and affordably."
                   </p>
                 </div>
               </ScrollReveal>
