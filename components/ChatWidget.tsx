@@ -31,6 +31,10 @@ export default function ChatWidget() {
   const [sessionCount, setSessionCount] = useState(0);
   const [limitReached, setLimitReached] = useState(false);
   const [showLabel, setShowLabel] = useState(true);
+  const [piiDismissed, setPiiDismissed] = useState(() => {
+    if (typeof window === "undefined") return true;
+    return sessionStorage.getItem("chat_pii_ok") === "1";
+  });
   const bottomRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -210,6 +214,18 @@ export default function ChatWidget() {
                   {s}
                 </button>
               ))}
+            </div>
+          )}
+
+          {/* Privacy notice, dismissible once per browser session */}
+          {!piiDismissed && (
+            <div style={{ padding: "8px 12px", background: "#fef9c3", borderTop: "1px solid #fde68a", fontSize: "11px", color: "#713f12", display: "flex", alignItems: "flex-start", gap: "6px" }}>
+              <span style={{ flex: 1 }}>Questions are logged. Do not share SSNs, EINs, or account numbers.</span>
+              <button
+                onClick={() => { sessionStorage.setItem("chat_pii_ok", "1"); setPiiDismissed(true); }}
+                aria-label="Dismiss privacy notice"
+                style={{ background: "none", border: "none", cursor: "pointer", color: "#713f12", fontSize: "14px", lineHeight: 1, padding: "0 0 0 4px", flexShrink: 0 }}
+              >&#x2715;</button>
             </div>
           )}
 
