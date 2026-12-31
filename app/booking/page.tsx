@@ -1,5 +1,7 @@
 // BOOKING PAGE TEMPORARILY DISABLED
 // To re-enable: delete this file content and restore the commented code below.
+// Also allow Calendly in contentSecurityPolicy (next.config.ts): https://assets.calendly.com in
+// script-src and style-src, and https://calendly.com in frame-src instead of 'none'.
 // Re-enable date target: a few weeks from April 2026.
 
 import { redirect } from "next/navigation";
