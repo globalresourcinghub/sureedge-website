@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: "Client Portal | SureEdge Tax & Advisory",
     description: "Upload documents, message your tax pro, track your return, and access 6 free financial tools. All in one secure place.",
     url: "/portal",
+    images: ["/sureedge-banner-preview.jpg"],
   },
 };
 

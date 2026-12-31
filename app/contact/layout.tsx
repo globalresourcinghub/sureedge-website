@@ -7,6 +7,7 @@ export const metadata: Metadata = {
     title: "Contact Us | SureEdge Tax & Advisory",
     description: "Reach out with questions. We respond within 2 business days.",
     url: "/contact",
+    images: ["/sureedge-banner-preview.jpg"],
   },
 };
 export default function Layout({ children }: { children: React.ReactNode }) {

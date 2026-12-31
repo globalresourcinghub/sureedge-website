@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: "About Us | SureEdge Tax & Advisory",
     description: "Meet the team behind SureEdge, a Texas-based virtual tax services business with a licensed Enrolled Agent, serving individuals and small businesses nationwide.",
     url: "/about",
+    images: ["/sureedge-banner-preview.jpg"],
   },
 };
 

@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     title: "Privacy Policy",
     description: "Privacy policy for SureEdge Tax & Advisory.",
     url: "/privacy",
+    images: ["/sureedge-banner-preview.jpg"],
   },
 };
 

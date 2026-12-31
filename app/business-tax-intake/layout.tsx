@@ -7,6 +7,7 @@ export const metadata: Metadata = {
     title: "Business Tax Return Quote | SureEdge Tax & Advisory",
     description: "Personalized fee quote within 2 business days.",
     url: "/business-tax-intake",
+    images: ["/sureedge-banner-preview.jpg"],
   },
 };
 export default function Layout({ children }: { children: React.ReactNode }) {
